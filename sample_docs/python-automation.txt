@@ -1,0 +1,6 @@
+Python automation scripts save hours of manual work. A Python script can
+clean spreadsheet data, rename files, call an API, and generate reports
+automatically. The Python standard library includes modules for CSV,
+JSON, files, and networking, so many automation tasks need no extra
+packages. Scheduling a Python script to run every day turns a one-time
+fix into a reliable automation system for a small business.

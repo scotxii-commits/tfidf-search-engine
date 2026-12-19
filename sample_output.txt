@@ -1,0 +1,6 @@
+Indexed 5 documents, 187 unique terms.
+Results for "espresso coffee brewing":
+  1. coffee.txt  (score 0.419722)
+Indexed 5 documents, 187 unique terms.
+Results for "python automation script":
+  1. python-automation.txt  (score 0.356368)
